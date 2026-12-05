@@ -1,7 +1,8 @@
 <img align="right" src="https://pbs.twimg.com/media/HNbysria8AAXlZN?format=jpg&name=large" width="550">
 
 $\color{#fc0303}{\textsf{WELCOME BACK. ENCORE!}}$ 
-$\color{#fc0303}{\textsf{PALADIN, LONE RANGER, ONE-MACHINE SHOW, ABOMINABLY CONSUMMATE, SUI GENERIS, BITTEN BITER OF THE ANTEDILUVIAN TAIL:}}$ 
+$\color{#fc0303}{\textsf{PALADIN, LONE RANGER, ONE-MACHINE SHOW,}}$ 
+$\color{#fc0303}{\textsf{ABOMINABLY CONSUMMATE, SUI GENERIS, BITTEN BITER OF THE ANTEDILUVIAN TAIL:}}$ 
 $\color{#fc0303}{\textsf{ALEA IACTA EST. ENCORE!}}$
 
 
