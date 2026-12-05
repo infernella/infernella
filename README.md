@@ -1,13 +1,9 @@
+<img align="right" src="https://pbs.twimg.com/media/HNbysria8AAXlZN?format=jpg&name=large" width="550">
+
 $\color{#fc0303}{\textsf{WELCOME BACK. ENCORE!}}$ 
 $\color{#fc0303}{\textsf{PALADIN, LONE RANGER, ONE-MACHINE SHOW, ABOMINABLY CONSUMMATE, SUI GENERIS, BITTEN BITER OF THE ANTEDILUVIAN TAIL:}}$ 
 $\color{#fc0303}{\textsf{ALEA IACTA EST. ENCORE!}}$
 
-
-<div align="right">
-
-<img src="https://pbs.twimg.com/media/HNbysria8AAXlZN?format=jpg&name=large" width="750">
-
-</div>
 
 <br>
 
@@ -25,7 +21,7 @@ text / text / text
 <br clear="left">
 
 <div align="left">
-<img src="https://pbs.twimg.com/media/HImwlTgbsAAt1CA?format=jpg&name=large" width="605" align="right" hspace="12">
+<img src="https://pbs.twimg.com/media/HImwlTgbsAAt1CA?format=jpg&name=large" width="305" align="right" hspace="12">
 
 $\color{#fc0303}{\textsf{ABOUT}}$ 
 
