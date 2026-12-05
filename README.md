@@ -49,7 +49,7 @@ inv1rno connoisseur
 
 
 
-[RENTRY](https://rentry.co/gabrielultrakill) · [STRAWPAGE](https://kyuparin.straw.page/)) · [ATABOOK](https://gasa4.atabook.org) · [TWITTER](https://x.com/inferniella) · [DECO MY TREE](https://decomytree.net/t/tpwbqttn)
+[RENTRY](https://rentry.co/gabrielultrakill) · [STRAWPAGE](https://kyuparin.straw.page/) · [ATABOOK](https://gasa4.atabook.org) · [TWITTER](https://x.com/inferniella) · [DECO MY TREE](https://decomytree.net/t/tpwbqttn)
 
 </div>
 ㅤㅤㅤㅤㅤㅤㅤ
