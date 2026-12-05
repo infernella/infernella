@@ -2,7 +2,7 @@
 
 $\color{#fc0303}{\textsf{WELCOME BACK. ENCORE!}}$ 
 
-$\color{#fc0303}{\textsf{PALADIN, LONE RANGER, ONE-MACHINE SHOW,}}$ 
+$\color{#fc0303}{\textsf{PALADIN, LONE RANGER, ONE-MACHINE SHOW}}$ 
 
 $\color{#fc0303}{\textsf{ABOMINABLY CONSUMMATE, SUI GENERIS,}}$ 
 
