@@ -53,7 +53,33 @@ inv1rno connoisseur
 
 </div>
 ㅤㅤㅤㅤㅤㅤㅤ
+<div align="center">
 
+<details>
+<summary>all my microlabels and flags and xenogenders and the alike</summary>
+
+these are all claimed for my sake and comfort and joy and fun
+"this is unncessary!!é "whats does ___ have to do with ___!!!!" I DONT CURR
+
+<img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/4495110b-e450-4627-b5c4-4325e75d2774" /> Gendergender: A flag for when you don't know what your gender is, but boy oh boy is it a gender!
+
+<img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/35dff23e-2180-400e-9ee6-73a85bca745f" /> cat relationship: For those that experience their relationships in a way similar to a cat. This could mean they feel best when their relationships respect their physical boundaries, that they feel they need space and breaks from others, that they are very particular about affection given to them, or whatever feeling like a cat means to them.
+
+<img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/c2de6892-54e9-4a45-8a99-71354df8ee03" /> EVIL transfem and EVIL transmasc alliance flag
+
+<img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/45095ddf-8e76-48de-9df0-ce04b74690d5" /> human-bodied: a term for when one's body is human, but one is not.
+
+<img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/fc6574cf-6fcb-4b10-81ef-41a5065c32c6" /> A flag exclusive to lesbians who are paranoid schizhophrenics.
+
+<img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/dc9bd774-923a-4097-a5ff-83d88aec0e91" /> Femme Knight: the experience of feeling as if being femme and being a knight are tied to one another, that one’s femmeness is knightly, expressed in a knight manner, feels like it makes one a knight, vice versa, or simply being a femme and a knight 
+
+<img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/6d93cc60-2b20-4de3-a656-38d018ac34da" /> schizophrenic intersex ;; a term for those who are both schizophrenic and intersex!
+
+MORE TO COME
+
+</details>
+
+</div>
 ㅤㅤㅤㅤㅤ
 <hr>
 
