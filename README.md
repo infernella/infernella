@@ -57,6 +57,9 @@ contraqueer neutral, anti radq
 ㅤㅤㅤㅤㅤㅤㅤ
 <div align="center">
 
+<img width="160" height="91" alt="image" src="https://github.com/user-attachments/assets/39add5be-2a92-4657-83a2-3a539e987dd5" />
+
+
 <details>
 <summary>all my microlabels and flags and xenogenders and the alike</summary>
 
