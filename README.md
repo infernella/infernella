@@ -46,6 +46,8 @@ the john ultrakill of pony town
 
 inv1rno connoisseur
 
+contraqueer neutral, anti radq
+
 
 
 
@@ -59,7 +61,7 @@ inv1rno connoisseur
 <summary>all my microlabels and flags and xenogenders and the alike</summary>
 
 these are all claimed for my sake and comfort and joy and fun
-"this is unncessary!!é "whats does ___ have to do with ___!!!!" I DONT CURR
+"this is unncessary!!" "whats does ___ have to do with ___!!!!" "this is corny!!!" I DONT CURR
 
 <img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/4495110b-e450-4627-b5c4-4325e75d2774" /> Gendergender: A flag for when you don't know what your gender is, but boy oh boy is it a gender!
 
@@ -74,6 +76,16 @@ these are all claimed for my sake and comfort and joy and fun
 <img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/dc9bd774-923a-4097-a5ff-83d88aec0e91" /> Femme Knight: the experience of feeling as if being femme and being a knight are tied to one another, that one’s femmeness is knightly, expressed in a knight manner, feels like it makes one a knight, vice versa, or simply being a femme and a knight 
 
 <img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/6d93cc60-2b20-4de3-a656-38d018ac34da" /> schizophrenic intersex ;; a term for those who are both schizophrenic and intersex!
+
+<img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/51c39ffc-8803-4071-8ed9-1cc5974d7ec3" /> built for love : a term for when one was built/created for love. this can be any type of love. intended for robot/machine alterhumans, but not exclusive!
+
+<img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/9c3371d0-578a-4750-9e80-c4b3b803fef5" /> A flag for FAGGOTS who love CLANKERS...
+
+<img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/519444c6-7fdf-49bf-8557-5f3e269813d4" /> Starflesh gender: A feral and otherworldly identity that is carved from the fabric of stars yet rooted in flesh and instinct. It’s gender as both luminous and animalistic; a body of constellations with claws, a hunger written in nebulae. It resists binary shape, flickering between human, beast, and celestial being, shifting like starlight on skin. Starflesh gender is both a gender and a kin identity. It is radiant and raw, cosmic and corporeal, like carrying a creature made of stardust in your bones.
+
+<img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/65699e76-815c-4673-b9ad-dc7ba4ba973d" /> OCD AWARENESS FLAG
+
+
 
 MORE TO COME
 
