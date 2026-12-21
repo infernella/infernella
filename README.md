@@ -82,7 +82,7 @@ these are all claimed for my sake and comfort and joy and fun
 
 <img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/51c39ffc-8803-4071-8ed9-1cc5974d7ec3" /> built for love : a term for when one was built/created for love. this can be any type of love. intended for robot/machine alterhumans, but not exclusive!
 
-<img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/9c3371d0-578a-4750-9e80-c4b3b803fef5" /> A flag for FAGGOTS who love CLANKERS...
+<img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/9c3371d0-578a-4750-9e80-c4b3b803fef5" /> A flag for FAGGOTS who love MACHINES...
 
 <img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/519444c6-7fdf-49bf-8557-5f3e269813d4" /> Starflesh gender: A feral and otherworldly identity that is carved from the fabric of stars yet rooted in flesh and instinct. It’s gender as both luminous and animalistic; a body of constellations with claws, a hunger written in nebulae. It resists binary shape, flickering between human, beast, and celestial being, shifting like starlight on skin. Starflesh gender is both a gender and a kin identity. It is radiant and raw, cosmic and corporeal, like carrying a creature made of stardust in your bones.
 
